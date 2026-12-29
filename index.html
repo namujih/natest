@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerala - God's Own Country</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">Kerala<span>Tourism</span></div>
+        <nav>
+            <a href="#destinations">Destinations</a>
+            <a href="#culture">Culture</a>
+            <a href="#plan">Plan Trip</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to God's Own Country</h1>
+            <p>Experience serene backwaters, misty hill stations, and vibrant traditions.</p>
+            <button id="explore-btn">Explore Destinations</button>
+        </div>
+    </section>
+
+    <!-- Filter & Destinations Section -->
+    <section id="destinations" class="container">
+        <h2>Top Destinations</h2>
+        
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="backwaters">Backwaters</button>
+            <button class="filter-btn" data-category="hills">Hill Stations</button>
+            <button class="filter-btn" data-category="heritage">Heritage</button>
+        </div>
+
+        <!-- Destination Cards -->
+        <div class="card-grid" id="card-grid">
+            <div class="card" data-category="hills">
+                <img src="https://unsplash.com" alt="Munnar Tea Gardens">
+                <div class="card-body">
+                    <h3>Munnar</h3>
+                    <p>Rolling tea plantations, misty valleys, and cool mountain air in Idukki.</p>
+                </div>
+            </div>
+
+            <div class="card" data-category="backwaters">
+                <img src="https://unsplash.com" alt="Alleppey Houseboat">
+                <div class="card-body">
+                    <h3>Alappuzha (Alleppey)</h3>
+                    <p>Famous for tranquil backwater cruises on traditional Kettuvallam houseboats.</p>
+                </div>
+            </div>
+
+            <div class="card" data-category="heritage">
+                <img src="https://unsplash.com" alt="Fort Kochi Chinese Fishing Nets">
+                <div class="card-body">
+                    <h3>Fort Kochi</h3>
+                    <p>A historic coastal town blending colonial architecture, art cafes, and Chinese fishing nets.</p>
+                </div>
+            </div>
+
+            <div class="card" data-category="hills">
+                <img src="https://unsplash.com" alt="Wayanad Forests">
+                <div class="card-body">
+                    <h3>Wayanad</h3>
+                    <p>Lush spice plantations, ancient Edakkal caves, and rich wildlife sanctuaries.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Trip Planner -->
+    <section id="plan" class="planner-section">
+        <h2>Quick Trip Estimator</h2>
+        <form id="trip-form">
+            <select id="dest-select" required>
+                <option value="" disabled selected>Select a Destination</option>
+                <option value="Munnar">Munnar</option>
+                <option value="Alappuzha">Alappuzha</option>
+                <option value="Fort Kochi">Fort Kochi</option>
+                <option value="Wayanad">Wayanad</option>
+            </select>
+            <input type="number" id="days-input" placeholder="Number of days (1-15)" min="1" max="15" required>
+            <button type="submit">Get Suggestion</button>
+        </form>
+        <p id="planner-output" class="output-msg"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Kerala Tourism Showcase. Built with HTML, CSS & JS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
